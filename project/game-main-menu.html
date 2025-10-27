@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+     <script>
+        let timestamp = new Date().getTime();
+        let link = document.createElement('link');
+        link.rel = 'stylesheet';
+        let script = document.createElement('script');
+        script.defer = true;
+
+        link.href  = 'main.css'   + `?${timestamp}`;
+        script.src = 'main.js'   + `?${timestamp}`;
+
+        document.head.appendChild(link);
+        document.head.appendChild(script);
+    </script>
+</head>
+<body>
+    <div id="content">
+        <div id="musicPlayer">
+            <button id="playMusicBtn" class="btnMusicStyle" onclick="playMusic()">Play Music</button>
+            <button id="muteMusicBtn" class="btnMusicStyle" onclick="muteMusic()">Mute Music</button>
+        </div>
+        <div id="overlay">
+            <div id="user"></div>
+            <div id="money"></div>
+            <div id="level"></div>
+        </div>
+
+        <div id="elementBox">
+            <div id="ownedTools">
+
+            </div>
+
+        <div id="buttons">
+            <div class="buttonClass" id="cat-shop"  onclick="generateCatShopOverlay()">
+                <img src="../resources/images/workercat.png" alt="icon" class="iconImage">
+            </div>
+            <div class="buttonClass" id="crafting-bench" onclick="generateCraftingOverlay()">
+                <img src="../resources/images/workBank.png" alt="icon" class="icon">
+            </div>
+            <div class="buttonClass" id="user-profile" onclick="generateUserOverlay()">
+                <img src="../resources/images/userProfile.png" alt="icon" class="icon">
+            </div>
+        </div>
+
+        
+
+
+
+        
+        </div>
+    </div>
+    
+        <div id="otherOverlays"></div>
+        <div id="craftingOverlay"></div>
+        <div id="catShopOverlay"></div>
+        <div id="UserOverlay"></div>
+        <div id="sushiPopupContainer"></div>
+</body>
+</html>

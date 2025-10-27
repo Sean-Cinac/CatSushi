@@ -1,0 +1,206 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4dcb9;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+    position: relative;
+}
+
+#login-content {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    position: relative;
+}
+
+
+.cat-top {
+    width: 180px;
+    position: absolute;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+h1#main-title {
+    font-size: 48px;
+    margin: 100px 0 40px;
+    color: #333;
+}
+
+
+.login-form {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-form label {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+    display: block;
+    text-align: left;
+    color: #333;
+}
+
+.inputForm {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #cfa77c;
+    border-radius: 8px;
+    background-color: #fff2e6;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.login-form input:focus {
+    border-color: #b48f69;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #cfa77c;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #b48f69;
+}
+
+#registerBox {
+    margin-top: 20px;
+}
+
+#registerBox p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.infoButton {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.infoButton:hover {
+    transform: scale(1.1);
+}
+
+#infoBox {
+    position: absolute;
+    top: 100px;
+    right: 20px;
+    width: 320px;
+    padding: 20px;
+    background-color: #fffefb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    color: #333;
+    display: none;
+    z-index: 10;
+}
+
+#infoBox h2 {
+    margin-top: 0;
+}
+
+#closeInfoButton {
+    margin-top: 20px;
+    background-color: #ff6f61;
+    color: white;
+}
+
+#closeInfoButton:hover {
+    background-color: #e85c50;
+}
+
+@media (max-width: 600px) {
+    .login-form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .cat-top {
+        width: 120px;
+    }
+
+    h1#main-title {
+        font-size: 36px;
+        margin-top: 80px;
+    }
+
+    .infoButton {
+        width: 50px;
+        height: 50px;
+    }
+}
+.custom-popup {
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    color: #333;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    z-index: 9999;
+    padding: 32px 40px 24px 40px;
+    min-width: 300px;
+    text-align: center;
+    font-size: 1.2em;
+    animation: popup-fadein 0.2s;
+}
+.custom-popup.success {
+    border: 3px solid #4caf50;
+}
+.custom-popup.error {
+    border: 3px solid #e85c50;
+}
+.custom-popup .popup-content button {
+    margin-top: 18px;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #cfa77c;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.custom-popup .popup-content button:hover {
+    background: #b48f69;
+}
+@keyframes popup-fadein {
+    from { opacity: 0; transform: translate(-50%, -60%);}
+    to { opacity: 1; transform: translate(-50%, -50%);}
+}
